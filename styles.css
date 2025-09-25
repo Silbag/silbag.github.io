@@ -1,0 +1,29 @@
+:root{--bg:#f7f7fb;--card:#ffffff;--text:#111827;--muted:#6b7280;--accent:#111827;--ring:#11182722}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:linear-gradient(#f9fafb,#fff)}
+.container{max-width:980px;margin:0 auto;padding:24px}
+.header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
+h1{margin:0;font-size:28px}
+.subtitle{color:var(--muted);font-size:14px}
+.controls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;position:sticky;top:0;background:linear-gradient(#f9fafb,#fff);padding:8px 0;z-index:5}
+.card{background:var(--card);border:1px solid #e5e7eb;border-radius:16px;padding:16px;box-shadow:0 1px 2px #0000000a}
+.input, select, textarea{width:100%;padding:10px 12px;border:1px solid #e5e7eb;border-radius:12px;outline:none}
+.input:focus, select:focus, textarea:focus{box-shadow:0 0 0 3px var(--ring);border-color:var(--accent)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid #e5e7eb;background:#fff;border-radius:12px;padding:10px 12px;cursor:pointer}
+.btn:hover{background:#f3f4f6}
+.badge{display:inline-block;padding:4px 8px;border-radius:999px;background:#f3f4f6;color:#374151;font-size:12px;margin-right:4px}
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.thumb{width:100%;height:170px;object-fit:cover;border-radius:12px;border:1px solid #e5e7eb;background:#f9fafb;display:block}
+.footer{color:var(--muted);font-size:12px;margin-top:24px}
+.small{font-size:12px;color:var(--muted)}
+label{font-size:12px;color:#6b7280;margin-bottom:4px;display:block}
+h2{margin:12px 0 8px 0}
+.entry-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.rating{display:flex;gap:4px;align-items:center}
+.star{cursor:pointer;font-size:18px;color:#d1d5db}
+.star.active{color:#fbbf24}
+.hidden{display:none}
+a{text-decoration:none;color:#111827}
